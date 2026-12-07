@@ -13,4 +13,13 @@ Automated LeetCode and GeeksforGeeks solutions synced by LeetSync
 | ------- |
 | [0125-valid-palindrome](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
+## Math
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
+## Greedy
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
