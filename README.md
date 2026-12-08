@@ -11,6 +11,7 @@ Automated LeetCode and GeeksforGeeks solutions synced by LeetSync
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
@@ -23,4 +24,12 @@ Automated LeetCode and GeeksforGeeks solutions synced by LeetSync
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
+## Array
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
