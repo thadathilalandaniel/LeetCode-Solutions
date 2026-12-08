@@ -19,6 +19,7 @@ Automated LeetCode and GeeksforGeeks solutions synced by LeetSync
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0007-reverse-integer) |
+| [0507-perfect-number](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
