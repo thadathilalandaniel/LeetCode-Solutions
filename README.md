@@ -13,6 +13,7 @@ Automated LeetCode and GeeksforGeeks solutions synced by LeetSync
 | ------- |
 | [0014-longest-common-prefix](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Math
@@ -33,4 +34,8 @@ Automated LeetCode and GeeksforGeeks solutions synced by LeetSync
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+## Hash Table
+|  |
+| ------- |
+| [0205-isomorphic-strings](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 <!---LeetCode Topics End-->
