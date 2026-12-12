@@ -6,6 +6,7 @@ Automated LeetCode and GeeksforGeeks solutions synced by LeetSync
 ## Two Pointers
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [1768-merge-strings-alternately](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/1768-merge-strings-alternately) |
@@ -13,6 +14,7 @@ Automated LeetCode and GeeksforGeeks solutions synced by LeetSync
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0344-reverse-string) |
@@ -50,4 +52,20 @@ Automated LeetCode and GeeksforGeeks solutions synced by LeetSync
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0389-find-the-difference) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
