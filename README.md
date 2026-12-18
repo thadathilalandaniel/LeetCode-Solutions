@@ -30,6 +30,7 @@ Automated LeetCode and GeeksforGeeks solutions synced by LeetSync
 | [0007-reverse-integer](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0507-perfect-number](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0507-perfect-number) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1903-largest-odd-number-in-string](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
@@ -41,6 +42,7 @@ Automated LeetCode and GeeksforGeeks solutions synced by LeetSync
 | [0014-longest-common-prefix](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0066-plus-one](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0283-move-zeroes](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/0283-move-zeroes) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/thadathilalandaniel/LeetCode-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Trie
 |  |
 | ------- |
